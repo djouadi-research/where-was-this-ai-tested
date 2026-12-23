@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://djouadi-research.github.io/where-was-this-ai-tested/sitemap.xml

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Where was this AI tested? Countries behind 1,293 FDA radiology AI tools</title>
+<meta name="claude:search" content="Look up 1,293 imaging AI tools on the FDA list and see which countries their test patients came from, with the sentence from the FDA summary and its page. Dark, quiet page: a real hand X-ray above one long block cut in four (805 name no country, 327 only the US, 155 another country, 6 an African one), then yearly shares, a country picker and a searchable list. Also: FDA radiology AI validation countries, AI medical device geography lookup, Africa in AI testing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Look up 1,293 imaging AI tools on the FDA list and see which countries their test patients came from, with the sentence and page of each FDA summary.">
+<meta name="author" content="Abdelmouaiz Djouadi">
+<link rel="canonical" href="https://djouadi-research.github.io/where-was-this-ai-tested/"><meta property="og:title" content="Where was this AI tested?"><meta property="og:description" content="Look up 1,293 imaging AI tools on the FDA list and see which countries their test patients came from, with the sentence and page of each FDA summary."><meta property="og:type" content="website"><meta property="og:url" content="https://djouadi-research.github.io/where-was-this-ai-tested/"><meta property="og:image" content="https://djouadi-research.github.io/where-was-this-ai-tested/share.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Where was this AI tested? Countries named in the FDA summaries of 1,293 radiology AI devices", "description": "For each radiology device on the FDA list of AI-enabled medical devices (22 December 2026), the countries its public summary names for the test patients and the training patients, with the sentence and the PDF page.", "url": "https://djouadi-research.github.io/where-was-this-ai-tested/", "creator": {"@type": "Person", "name": "Abdelmouaiz Djouadi", "@id": "https://orcid.org/0009-0006-8966-6336", "url": "https://orcid.org/0009-0006-8966-6336"}, "datePublished": "2026-12-23", "isAccessibleForFree": true, "keywords": ["radiology", "artificial intelligence", "FDA", "medical devices", "external validation", "geographic diversity", "Africa", "training data"], "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://djouadi-research.github.io/where-was-this-ai-tested/where-was-this-ai-tested.csv"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* OUR STYLE v4 · quiet strength. Rules: Tools/OurStyle/README.md */
+:root{color-scheme:light;--bg:#15171a;--up:#1d2023;--bone:#ece7dd;--dim:#a8a49b;--mid:#8d8b85;--low:#5b5a57;--one:#cf7b45;--stone:#efece5;--ink:#15171a;--soft:#5d5953;--hair:#d3cec4;--hit:#974616;--line:#ece7dd2e;--big:"Source Serif 4",Georgia,serif;--text:"Source Sans 3","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{height:100%}
+body{margin:0;background:var(--bg);color:var(--bone);font:400 17px/1.55 var(--text);font-variant-numeric:lining-nums;overflow-x:clip}
+.band{padding:clamp(36px,4.4vw,68px) max(4.4vw,18px)}.in{max-width:1240px;margin:auto}
+h1,h2,#say{font-family:var(--big);font-weight:600;letter-spacing:-.012em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,5.9vw,82px);line-height:1.03}h2{font-size:clamp(23px,2.3vw,31px);line-height:1.22}
+h3{font:600 18px/1.35 var(--text);margin:0;overflow-wrap:anywhere}
+a{color:var(--hit)}button,input{font:inherit;color:inherit;border-radius:0}button{background:none;border:0;padding:0;cursor:pointer;text-align:start}
+:focus-visible{outline:2px solid var(--one);outline-offset:3px}
+ol{list-style:none;margin:0;padding:0}.meta{color:var(--soft);font-size:15px;line-height:1.45}
+.pl{margin:0 0 12px;font-weight:600;max-width:70ch}summary .pl{margin:0}.pl span:not(:last-child)::after{content:", "}.pl .a{color:var(--hit)}
+.q{margin:0 0 10px;max-width:68ch;overflow-wrap:anywhere}.q a{white-space:nowrap}.note{color:var(--soft);margin:0 0 10px;max-width:68ch}
+.ask{font-weight:600;min-height:44px;padding:0 18px;background:var(--ink);color:var(--bone)}
+textarea{display:block;width:100%;max-width:68ch;margin-top:12px;font:inherit;border:1px solid var(--hair);padding:14px 16px;color:var(--ink);background:#fff}
+.film{background:var(--bg);color:var(--bone)}.film a{color:inherit}.name{margin:0 0 14px}.lead{margin:20px 0 0;max-width:46ch;color:var(--dim);font-size:19px;line-height:1.5}
+li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:6px 36px;padding:18px 0;border-top:1px solid var(--hair)}
+.about{background:var(--bg);color:var(--dim)}.about .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 9%}.about h2{margin-bottom:12px;color:var(--bone);font-size:23px}.about p{margin:0 0 12px;max-width:64ch}.about a{color:var(--bone)}
+main{background:var(--stone);color:var(--ink)}
+/* top: the question, then one block cut in four */
+.hero{padding-bottom:0}@media(min-width:900px){.hero .say{min-height:clamp(480px,43vw,600px)}}.hero .in{position:relative}
+.say{position:relative;z-index:1;width:min(600px,52%);padding-bottom:clamp(60px,7vw,104px)}
+.find{display:flex;margin-top:34px;max-width:480px}.find input{flex:1;height:56px;border:1px solid var(--mid);border-right:0;background:var(--up);color:var(--bone);padding:0 18px}.find input::placeholder{color:var(--dim)}
+.find button{flex:none;height:56px;padding:0 26px;background:var(--bone);color:var(--ink);font-weight:600}
+label{display:block;font-weight:600}.try{margin:12px 0 0;color:var(--dim)}.try button{color:var(--bone);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;min-height:32px;padding:0 4px}
+#xr{position:absolute;right:9%;bottom:calc(100% - 1px);width:clamp(330px,32.6vw,462px);display:block;pointer-events:none}
+.plate{position:relative}
+#key{display:grid;grid-template-columns:805fr 327fr 155fr 6fr;position:relative}
+#key button[data-g]{padding:0 14px 14px 0;display:flex;flex-direction:column;justify-content:flex-start}#key [data-g]::before{content:"";display:block;height:clamp(64px,7vw,96px);background:var(--c);margin-right:-14px;margin-bottom:16px;flex:none}
+#key [data-g=none]{--c:var(--bone)}#key [data-g=us]{--c:var(--mid)}#key [data-g=other]{--c:var(--low)}#key [data-g=africa]{--c:var(--one)}
+#key b{display:block;font:600 clamp(30px,3.5vw,48px)/1 var(--big);margin-bottom:6px;color:var(--bone)}#key button{color:var(--dim);line-height:1.35}
+#key button[data-g=africa]{overflow:visible;padding:0}#key [data-g=africa]::before{margin-right:0}
+#key [data-g=africa] span{position:absolute;right:0;bottom:calc(100% + 14px);width:118px;text-align:right;color:var(--bone)}#key [data-g=africa] b{color:var(--one)}
+#key.on [data-g]:not([aria-pressed=true]){opacity:.38}#key [aria-pressed=true]{color:var(--bone)}
+#jump{min-height:48px;padding:0 22px;background:var(--bone);color:var(--ink);font-weight:600;margin-top:18px}
+.tool .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px 7%}
+#yrs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0 8px;margin-top:26px}
+#yrs button{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:center;font-size:14px;line-height:1.35;color:var(--dim);padding-bottom:6px}#yrs b{display:block;color:var(--bone);font-size:15px;font-weight:600;white-space:nowrap;padding-top:8px}
+#yrs small{font-size:13px}#yrs span{flex:none;position:relative;display:block;height:clamp(150px,25vw,330px);border-bottom:2px solid var(--bone)}#yrs i{position:absolute;left:0;right:0;bottom:0;background:var(--mid)}#yrs em{position:absolute;left:0;right:0;font:600 clamp(14px,1.4vw,18px)/1 var(--text);color:var(--bone);padding-bottom:7px}
+#yrs button:nth-child(2) i,#yrs button:nth-child(7) i,#yrs button:nth-child(8) i,#yrs button:hover i,#yrs [aria-pressed=true] i{background:var(--bone)}#yrs [aria-pressed=true] b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.pk{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 24px;margin-bottom:12px}.sw{display:flex;gap:20px}.sw button{min-height:44px;color:var(--dim);border-bottom:2px solid transparent}.sw [aria-pressed=true]{color:var(--bone);border-color:var(--bone)}
+.ct{display:grid;grid-template-columns:128px minmax(0,1fr);gap:0 14px;border-top:1px solid var(--line);padding:9px 0}.ct:last-child{border-bottom:1px solid var(--line)}
+.ct>button{align-self:start;font-weight:600;min-height:32px;line-height:32px}.ct div{display:flex;flex-wrap:wrap;gap:0 18px}.ct div button{min-height:32px;line-height:32px;white-space:nowrap}.ct div button::after{content:attr(data-n);font-size:14px;margin-left:5px;color:var(--dim)}
+.ct button:hover{text-decoration:underline;text-underline-offset:4px}.ct [aria-pressed=true],.ct [aria-pressed=true]::after{background:var(--bone);color:var(--ink)!important;box-shadow:-6px 0 var(--bone),6px 0 var(--bone)}
+.hd{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:space-between;margin-bottom:16px}#say{font-size:clamp(24px,2.5vw,34px);line-height:1.2}
+.so{display:flex;flex-wrap:wrap;gap:0 18px}.so button{min-height:44px;color:var(--soft)}.so [aria-pressed=true]{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}#clear{color:var(--hit)!important;text-decoration:underline;text-underline-offset:3px}
+#list li{display:block;padding:0}#list li:last-child{border-bottom:1px solid var(--hair)}
+summary{display:grid;grid-template-columns:12px minmax(0,5fr) minmax(0,5fr) 112px;gap:4px 18px;padding:15px 0;cursor:pointer;list-style:none;align-items:baseline}summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:12px;height:12px;background:var(--c);align-self:start;margin-top:7px}summary.none::before{box-shadow:inset 0 0 0 1.5px var(--mid)}summary.us{--c:var(--mid)}summary.other{--c:#3e3d3b}summary.africa{--c:var(--one)}
+summary:hover h3{text-decoration:underline;text-underline-offset:4px}summary>.meta{text-align:end;white-space:nowrap}.no{color:var(--soft)}
+.more{padding:2px 0 26px 30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 40px;align-items:end}
+.pager{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding-top:28px}.pager button{font-weight:600;min-height:50px;color:var(--bone);background:var(--ink);padding:0 26px}.pager button:disabled{display:none}
+@media(max-width:899px){#key button[data-g=africa]{padding:11px 0}.tool .in,.about .in,li{grid-template-columns:minmax(0,1fr)}.say{width:56%}#xr{right:-4%;width:46%}
+#key{display:block;padding-top:clamp(64px,9vw,84px)}#key::before{content:"";position:absolute;left:0;right:0;top:0;height:clamp(52px,8vw,72px);background:linear-gradient(90deg,var(--bone) 62.3%,var(--mid) 62.3% 87.5%,var(--low) 87.5% 99%,var(--one) 99%)}
+#key button[data-g]{display:grid;grid-template-columns:12px minmax(0,1fr);gap:0 14px;width:100%;padding:11px 0;border-bottom:1px solid var(--line);align-items:baseline}#key [data-g]::before{height:12px;width:12px;margin:0}#key button span{display:grid;grid-template-columns:76px 1fr;align-items:baseline;gap:10px}#key [data-g=africa] span{position:static;width:auto;text-align:start}#key b{font-size:30px;margin:0}}
+@media(max-width:619px){.say{width:auto;padding-bottom:0}.lead{font-size:18px}.find button{padding:0 18px}#xr{position:relative;right:auto;bottom:auto;width:78%;margin:26px auto -1px;max-width:330px;height:300px;object-fit:cover;object-position:50% 0}
+#yrs{gap:0 5px}#yrs button{font-size:13px}#yrs b{font-size:13px}#yrs em{font-size:13px}
+.ct{display:block;padding:0}.ct>button{width:100%;min-height:46px;line-height:46px;display:flex;justify-content:space-between}.ct>button::after{content:"+";font-weight:400;font-size:22px}.ct.open>button::after{content:"\2212"}.ct div{display:none;padding-bottom:10px}.ct.open div{display:flex}.ct div button{min-height:42px;line-height:42px}
+summary{grid-template-columns:12px minmax(0,1fr) auto;gap:2px 12px}summary .w{grid-column:2/-1;grid-row:2}.more{grid-template-columns:minmax(0,1fr);padding-left:24px}}
+</style>
+</head>
+<body>
+<header class="band film hero"><div class="in">
+<div class="say">
+<h1>Where was this AI tested?</h1>
+<p class="lead">Most imaging AI tools on the FDA list name no country for their test patients. Look yours up.</p>
+<form class="find" id="f"><input id="s" type="search" aria-label="Tool, company or FDA number" placeholder="Tool or company" autocomplete="off"><button>Look up</button></form>
+<p class="try">Try <button data-s="Aidoc">Aidoc</button> <button data-s="Annalise">Annalise</button> <button data-s="K233342">K233342</button></p>
+</div>
+<div class="plate"><img id="xr" src="xray.webp" alt="X-ray of an open hand">
+<div id="key" role="group" aria-label="What the summary names for the test patients">
+<button data-g="none" aria-pressed="false"><span><b>805</b>name no country</span></button>
+<button data-g="us" aria-pressed="false"><span><b>327</b>name the US and no other country</span></button>
+<button data-g="other" aria-pressed="false"><span><b>155</b>name a country outside the US and Africa</span></button>
+<button data-g="africa" aria-pressed="false"><span><b>6</b>name an African country</span></button>
+</div><button id="jump" hidden></button></div>
+</div></header>
+<section class="band tool"><div class="in">
+<div><h2>In 2020, 85% of tools named no country. In 2025, 49%. So far in 2026, 56%.</h2><div id="yrs" role="group" aria-label="Year of the FDA decision"></div></div>
+<div><div class="pk"><h2>Pick a country</h2><div class="sw" id="w" role="group" aria-label="Which patients"><button data-w="t" aria-pressed="true">Test patients</button><button data-w="tr" aria-pressed="false">Training patients</button></div></div><div id="co"></div></div>
+</div></section>
+<main class="band" id="res"><div class="in">
+<div class="hd"><p id="say" aria-live="polite">Loading the 1,293 tools…</p><div class="so" id="o" role="group" aria-label="Order"><button id="clear" hidden>Show all the tools</button><button data-o="new" aria-pressed="true">Newest</button><button data-o="old" aria-pressed="false">Oldest</button><button data-o="az" aria-pressed="false">A to Z</button></div></div>
+<ol id="list"></ol>
+<div class="pager" id="pager" hidden><button id="prev">Back</button><button id="next">Next</button><span id="pos"></span></div>
+</div></main>
+<section class="band film"><div class="in"><h2>By country</h2><p class="pl" style="font-weight:400;margin-top:16px;max-width:none"><span><a href="country/argentina.html">Argentina</a></span><span><a href="country/australia.html">Australia</a></span><span><a href="country/austria.html">Austria</a></span><span><a href="country/bahrain.html">Bahrain</a></span><span><a href="country/barbados.html">Barbados</a></span><span><a href="country/belgium.html">Belgium</a></span><span><a href="country/brazil.html">Brazil</a></span><span><a href="country/bulgaria.html">Bulgaria</a></span><span><a href="country/canada.html">Canada</a></span><span><a href="country/chile.html">Chile</a></span><span><a href="country/china.html">China</a></span><span><a href="country/czech-republic.html">Czech Republic</a></span><span><a href="country/denmark.html">Denmark</a></span><span><a href="country/dominican-republic.html">Dominican Republic</a></span><span><a href="country/egypt.html">Egypt</a></span><span><a href="country/el-salvador.html">El Salvador</a></span><span><a href="country/finland.html">Finland</a></span><span><a href="country/france.html">France</a></span><span><a href="country/germany.html">Germany</a></span><span><a href="country/greece.html">Greece</a></span><span><a href="country/hong-kong.html">Hong Kong</a></span><span><a href="country/india.html">India</a></span><span><a href="country/indonesia.html">Indonesia</a></span><span><a href="country/iraq.html">Iraq</a></span><span><a href="country/ireland.html">Ireland</a></span><span><a href="country/israel.html">Israel</a></span><span><a href="country/italy.html">Italy</a></span><span><a href="country/jamaica.html">Jamaica</a></span><span><a href="country/japan.html">Japan</a></span><span><a href="country/kazakhstan.html">Kazakhstan</a></span><span><a href="country/kenya.html">Kenya</a></span><span><a href="country/lithuania.html">Lithuania</a></span><span><a href="country/malaysia.html">Malaysia</a></span><span><a href="country/mexico.html">Mexico</a></span><span><a href="country/morocco.html">Morocco</a></span><span><a href="country/netherlands.html">Netherlands</a></span><span><a href="country/new-zealand.html">New Zealand</a></span><span><a href="country/nigeria.html">Nigeria</a></span><span><a href="country/norway.html">Norway</a></span><span><a href="country/peru.html">Peru</a></span><span><a href="country/philippines.html">Philippines</a></span><span><a href="country/poland.html">Poland</a></span><span><a href="country/portugal.html">Portugal</a></span><span><a href="country/romania.html">Romania</a></span><span><a href="country/singapore.html">Singapore</a></span><span><a href="country/south-africa.html">South Africa</a></span><span><a href="country/south-korea.html">South Korea</a></span><span><a href="country/spain.html">Spain</a></span><span><a href="country/sweden.html">Sweden</a></span><span><a href="country/switzerland.html">Switzerland</a></span><span><a href="country/taiwan.html">Taiwan</a></span><span><a href="country/thailand.html">Thailand</a></span><span><a href="country/turkey.html">Turkey</a></span><span><a href="country/uganda.html">Uganda</a></span><span><a href="country/ukraine.html">Ukraine</a></span><span><a href="country/united-kingdom.html">United Kingdom</a></span><span><a href="country/united-states.html">United States</a></span><span><a href="country/vatican-city.html">Vatican City</a></span><span><a href="country/venezuela.html">Venezuela</a></span><span><a href="country/vietnam.html">Vietnam</a></span><span><a href="country/zambia.html">Zambia</a></span></p><p><a href="tools.html">All the tools, by name</a></p></div></section>
+<section class="band about"><div class="in">
+<div><h2>What it can't tell you</h2>
+<p>A tool that names no country may well have been tested abroad: its summary doesn't say so. The 805 also hold tools that give only a region, a public dataset or a hospital's name, and tools whose summary describes no test on patient data.</p>
+<p>An AI read the summaries, from the FDA list of 22 December 2026. 20 of the 1,293 were then checked by hand, and 3 of those corrected. No person has checked the rest. 30 tools are marked “less sure”.</p>
+<p>Algeria and Tunisia were not found in any of the summaries.</p></div>
+<div><h2>Abdelmouaiz Djouadi</h2>
+<p>Medical student, Batna, Algeria. <a href="https://orcid.org/0009-0006-8966-6336">ORCID 0009-0006-8966-6336</a></p>
+<p>To cite: Djouadi A. Where was this AI tested? Countries named in the FDA summaries of 1,293 radiology AI devices. 2026.</p>
+<p>X-ray: <a href="https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg">Wikimedia Commons</a>, CC0.</p>
+<p><a href="where-was-this-ai-tested.csv">Download the table (CSV)</a>. Source: <a href="https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices">FDA list of AI-enabled medical devices</a>.</p></div>
+</div></section>
+<script>
+{
+const $=i=>document.getElementById(i),R={EUR:'Europe',ASI:'Asia',NAM:'North America',SAM:'South America',AFR:'Africa',OUS:'outside the US'},AF='ZA EG MA KE UG ZM NG'.split(' ');
+const CO=[['Africa','AFR '+AF.join(' ')],['Asia','ASI BH CN HK ID IL IN IQ JP KR KZ MY PH SG TH TR TW VN'],['Europe','EUR AT BE BG CH CZ DE DK ES FI FR GB GR IE IT LT NL NO PL PT RO SE UA VA'],['North America','NAM US CA MX BB DO JM SV'],['Oceania','AU NZ'],['South America','SAM AR BR CL PE VE']].map(([n,l])=>[n,new Set(l.split(' '))]);
+const dn=new Intl.DisplayNames(['en'],{type:'region'}),nm=c=>R[c]||({KR:'South Korea',HK:'Hong Kong',TR:'Turkey',CZ:'Czech Republic'})[c]||dn.of(c),the=c=>(['US','GB','NL','PH','DO'].includes(c)?'the ':'')+nm(c);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>`&#${m.charCodeAt(0)};`),fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),num=n=>n.toLocaleString('en');
+const SAY={R:'Names a region, no country.',V:'Says several places, names no country.',D:'Names a public dataset, not where its patients came from.'};
+const NONE='No place found for the test patients. Either the summary doesn\u2019t say, or it describes no test on patient data.';
+const GS={africa:'an African country',other:'a country outside the US and Africa',us:'the US and no other country',none:'no country'};
+let A=[],F=[],g='',k='',c='',w='t',y='',o='new',pg=0;const N=innerWidth<620?10:20;
+const day=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const chips=l=>l.map(c=>`<span${AF.includes(c)||c=='AFR'?' class="a"':''}>${esc(nm(c))}</span>`).join('');
+const quo=(q,u)=>q.map(([p,t])=>`<p class="q">\u201c${esc(t)}\u201d ${u?`<a href="${esc(u)}#page=${p}" target="_blank" rel="noopener">page ${p}</a>`:'page '+p}</p>`).join('');
+const card=(x,op)=>`<li><details${op?' open':''}><summary class="${x.g}"><div><h3>${esc(x.d)}</h3><div class="meta">${esc(x.c)}</div></div><div class="w">${x.t.length?`<p class="pl">${chips(x.t)}</p>`:'<span class="no">No country named</span>'}</div><div class="meta">${day(x.y)}</div></summary><div class="more"><div>${x.q.length?quo(x.q,x.u):`<p class="q">${SAY[x.k]||(x.t.length?'Names no country.':NONE)}</p>`}${x.x||x.o?`<p class="note">${x.x?'Less sure. ':''}${x.o?esc(x.o[0].toUpperCase()+x.o.slice(1))+'.':''}</p>`:''}${x.tr.length?`<p class="note">Trained on patients from ${esc(x.tr.map(the).join(', '))}:</p>${quo(x.tq,x.u)}`:''}${x.u?`<a href="${esc(x.u)}" target="_blank" rel="noopener">FDA summary ${esc(x.n)}</a>`:esc(x.n)} &nbsp; <a href="tool/${esc(x.n.toLowerCase().replace('/','-'))}.html">This tool’s own page</a></div><div><button class="ask" data-n="${esc(x.n)}">Copy a question for the maker</button></div></div></details></li>`;
+const ask=x=>`Hello,\n\nI am looking at ${x.d} (${x.n}). Its public FDA summary ${x.t.length?'names '+x.t.map(the).join(', '):'names no country'} for the test patients.\n\n1. Which countries and hospitals did the test patients come from?\n2. How many patients came from each?\n3. Do you have results for patients from my country, or can we test it on our own scans before we use it?\n\nThank you.`;
+const inY=x=>!y||(y=='to 2015'?x.y<'2016':y=='to 2019'?x.y<'2020':x.y.startsWith(y));
+function run(keep){if(!keep)pg=0;const s=fold($('s').value.trim()).split(/\s+/).filter(Boolean),K=k&&CO.find(z=>z[0]==k)[1];
+ F=A.filter(x=>(!g||x.g==g)&&(!K||x[w].some(q=>K.has(q)))&&(!c||x[w].includes(c))&&(c||k||w=='t'||x.tr.length)&&inY(x)&&s.every(t=>x.f.includes(t)));
+ const L=[...F].sort(o=='az'?(a,b)=>a.d.localeCompare(b.d):o=='old'?(a,b)=>a.y<b.y?-1:1:(a,b)=>a.y>b.y?-1:1),n=F.length,one=n==1,any=g||k||c||y||s.length||w=='tr',v=w=='tr'?'training':'test';
+ const when=y?y.startsWith?.('to')?`, up to ${y.slice(3)}`:`, ${y}`:'',found=s.length?` match${one?'es':''} \u201c${$('s').value.trim()}\u201d`:'';
+ $('say').textContent=!n?'No tool matches. Try part of the name.':c||k?`${num(n)} ${one?'tool names':'tools name'} ${c?the(c):'a place in '+k} for the ${v} patients${when}`:g?`${num(n)} ${one?'tool names':'tools name'} ${GS[g]}${when}`:any?`${num(n)} ${one?'tool':'tools'}${found||(w=='tr'?` ${one?'names':'name'} a place for the training patients`:'')}${when}`:`All ${num(n)} tools`;
+ $('clear').hidden=!any;const Q=Math.ceil(n/N);$('list').innerHTML=L.slice(pg*N,pg*N+N).map((x,i)=>card(x,n<4||(i==0&&any&&!pg))).join('');$('pager').hidden=Q<2;$('pos').textContent=`Page ${pg+1} of ${Q}`;$('prev').disabled=!pg;$('next').disabled=pg>=Q-1;
+ const press=(i,a,v)=>{for(const b of $(i).querySelectorAll(`[data-${a}]`))b.setAttribute('aria-pressed',b.dataset[a]==v)};press('key','g',g);$('key').classList.toggle('on',!!g);press('yrs','y',y);press('w','w',w);press('o','o',o);press('co','c',c);press('co','k',k);
+ /* phone: one continent open at a time, Africa first */
+ for(const d of $('co').children)d.classList.toggle('open',k||c?k==d.dataset.r||!!c&&CO.find(z=>z[0]==d.dataset.r)[1].has(c):d.dataset.r=='Africa');
+ const J=$('jump');J.hidden=!(g||y)||!n;J.textContent=`See ${one?'this tool':'these '+num(n)}`}
+function countries(){const m={};A.forEach(x=>x[w].forEach(q=>m[q]=(m[q]||0)+1));
+ $('co').innerHTML=CO.map(([n,S])=>{const l=[...S].filter(q=>m[q]&&!R[q]).sort((a,b)=>m[b]-m[a]||nm(a).localeCompare(nm(b)));return l.length?`<div class="ct" data-r="${n}"><button data-k="${n}" aria-pressed="false">${n}</button><div>${l.map(q=>`<button data-c="${q}" data-n="${m[q]}" aria-pressed="false">${esc(nm(q))}</button>`).join('')}</div></div>`:''}).join('')}
+const trend=()=>{$('yrs').innerHTML=['to 2019',2020,2021,2022,2023,2024,2025,2026].map(n=>{const l=A.filter(x=>n=='to 2019'?x.y<'2020':x.y.startsWith(n)),p=l.filter(x=>x.g=='none').length/l.length*100;return `<button data-y="${n}" aria-pressed="false" aria-label="${n}: ${Math.round(p)}% of ${l.length} tools name no country"><span><i style="height:${p}%"></i><em style="bottom:${p}%">${Math.round(p)}%</em></span><b>${n=='to 2019'?'\u2264 2019':n}</b>${l.length}${n==2026?'<small>so far</small>':''}</button>`}).join('')};
+const reset=()=>{g=k=c=y='';$('s').value=''},show=()=>$('res').scrollIntoView({block:'start'});
+fetch('tools.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{A=j.filter(x=>x.g!='nofile');A.forEach(x=>x.f=fold([x.n,x.d,x.c].join(' ')));F=A;trend();countries();run()}).catch(()=>{$('say').textContent='The list did not load. Reload the page to try again.'});
+$('s').oninput=()=>{const v=$('s').value;reset();$('s').value=v;run()};$('f').onsubmit=e=>{e.preventDefault();show()};
+document.querySelector('.try').onclick=e=>{const b=e.target.closest('[data-s]');if(b){reset();$('s').value=b.dataset.s;run();show()}};
+$('jump').onclick=e=>{e.stopPropagation();show()};
+$('key').onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;const v=g==b.dataset.g?'':b.dataset.g,t=y;reset();y=t;w='t';countries();g=v;run()};
+$('co').onclick=e=>{const b=e.target.closest('button');if(!b)return;const K=b.dataset.k||'',q=b.dataset.c||'',t=y,off=K?k==K:c==q;reset();y=t;if(!off){k=K;c=q}run()};
+$('w').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;w=b.dataset.w;g='';countries();run()};
+$('o').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='clear'){reset();w='t';countries()}else o=b.dataset.o;run()};
+$('yrs').onclick=e=>{const b=e.target.closest('[data-y]');if(!b)return;y=y==b.dataset.y?'':b.dataset.y;run()};
+$('list').onclick=e=>{const b=e.target.closest('.ask');if(!b)return;const t=ask(A.find(x=>x.n==b.dataset.n)),open=()=>{const h=b.closest('.more');let p=h.querySelector('textarea');if(!p){p=document.createElement('textarea');p.rows=10;p.readOnly=true;p.setAttribute('aria-label','Question for the maker');h.firstElementChild.append(p)}p.value=t;p.select()};navigator.clipboard?navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied';open()},open):open()};
+const go=d=>{pg+=d;run(1);show()};$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+}
+</script>
+</body>
+</html>
