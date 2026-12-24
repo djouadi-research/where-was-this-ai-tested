@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this table, please cite it as below."
 title: "Where was this AI tested? Countries named in the FDA summaries of 1,293 radiology AI devices"
 type: dataset
+doi: 10.5281/zenodo.25581958
 authors:
   - family-names: Djouadi
     given-names: Abdelmouaiz
